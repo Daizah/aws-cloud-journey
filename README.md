@@ -33,7 +33,7 @@ Every project here was built by me, verified, and written up with the commands, 
 | 6 | [Firewall and SSH Hardening](linux-firewall-hardening/) | ufw, OpenSSH | Default-deny firewall, root login disabled |
 | 7 | [Automated Backups](linux-backup-automation/) | Bash, tar, cron, systemd timers | Scripting, scheduling, retention policy |
 | 8 | [Portfolio Site on S3 with a Contact Form](s3-portfolio-website/) | S3, bucket policy, Formspree | Static website hosting, custom error page, public read access, live contact form |
-| 9 | [Adding Persistent Storage with Amazon EBS](ebs-volume-storage/) | EC2, EBS, parted, ext4, /etc/fstab | Attaching, partitioning, formatting, and persistently mounting cloud storage |
+| 9 | [Amazon EBS: Storage, Snapshots, and Recovery](ebs-volume-storage/) | EC2, EBS, snapshots, parted, ext4, /etc/fstab | Attaching, formatting, and persistently mounting storage; point-in-time backup and restore |
 
 ### Completed in Bootcamp (write-ups coming)
 
@@ -59,7 +59,7 @@ Every project here was built by me, verified, and written up with the commands, 
 
 | Area | Skills |
 |---|---|
-| **AWS** | S3 static website hosting with custom error pages, VPC design (CIDR, subnets, route tables), IAM users, groups, and JSON policies, EC2 launch and tagging, EBS volumes |
+| **AWS** | S3 static website hosting with custom error pages, VPC design (CIDR, subnets, route tables), IAM users, groups, and JSON policies, EC2 launch and tagging, EBS volumes and snapshots |
 | **Security** | Least privilege, tag-based access conditions, explicit deny, firewall default-deny, disabling root SSH, Linux file permissions (setgid, 2750/640) |
 | **Linux** | Ubuntu, Amazon Linux, apt, systemd services and timers, users and groups, file permissions, `/etc/hosts`, disk partitioning, ext4, mounting and `/etc/fstab` |
 | **Web servers** | nginx server blocks, config testing and reloads, testing with curl |
